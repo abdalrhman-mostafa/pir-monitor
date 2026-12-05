@@ -1,0 +1,4 @@
+services:
+  exporter:
+    build: ../exporter
+    image: pir-exporter:local
