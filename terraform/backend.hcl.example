@@ -1,0 +1,5 @@
+bucket       = "REPLACE_WITH_A_UNIQUE_TERRAFORM_STATE_BUCKET"
+key          = "pir-motion/terraform.tfstate"
+region       = "eu-north-1"
+encrypt      = true
+use_lockfile = true

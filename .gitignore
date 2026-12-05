@@ -1,2 +1,18 @@
-# Mosquitto credentials
+# Local environment and credentials
+.env
+.env.*
+!.env.example
 deploy/passwd
+**/secrets.h
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+
+# Terraform local data
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+!terraform/terraform.tfvars.example
+terraform/*.tfplan
+terraform/crash.log

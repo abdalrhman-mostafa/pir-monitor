@@ -1,0 +1,6 @@
+services:
+  exporter:
+    build: ../exporter
+    image: pir-exporter:local
+    ports:
+      - "8000:8000"

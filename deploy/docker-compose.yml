@@ -5,14 +5,16 @@ services:
     volumes:
       - ./mosquitto.conf:/mosquitto/config/mosquitto.conf
       - ./passwd:/mosquitto/config/passwd
+      - mosq_data:/mosquitto/data
     restart: unless-stopped
 
   exporter:
-    image: ${REGISTRY}/pir-exporter:${TAG:-latest}
+    image: ${REGISTRY:-local}/pir-exporter:${TAG:-latest}
     environment:
       MQTT_HOST: mosquitto
+      MQTT_PORT: 1883
       MQTT_USER: esp32
-      MQTT_PASS: ${MQTT_PASS}
+      MQTT_PASS: ${MQTT_PASS:?Set MQTT_PASS in the local/server .env file}
     depends_on: [mosquitto]
     restart: unless-stopped
 
@@ -20,6 +22,7 @@ services:
     image: prom/prometheus:v3.1.0
     volumes:
       - ./prometheus.yml:/etc/prometheus/prometheus.yml
+      - ./prometheus-alerts.yml:/etc/prometheus/alerts.yml:ro
       - prom_data:/prometheus
     ports: ["9090:9090"]
     restart: unless-stopped
@@ -27,11 +30,16 @@ services:
     image: grafana/grafana:11.4.0
     ports: ["3000:3000"]
     environment:
-      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASS:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASS:?Set GRAFANA_PASS in the local/server .env file}
+      GF_SERVER_ROOT_URL: "${GRAFANA_ROOT_URL:-http://localhost:3000/}"
+      GF_SECURITY_COOKIE_SECURE: ${GRAFANA_COOKIE_SECURE:-false}
     volumes:
       - graf_data:/var/lib/grafana
       - ./grafana/provisioning:/etc/grafana/provisioning
       - ./grafana/dashboards:/var/lib/grafana/dashboards
     restart: unless-stopped
 
-volumes: { prom_data: {}, graf_data: {} }
+volumes:
+  mosq_data: {}
+  prom_data: {}
+  graf_data: {}

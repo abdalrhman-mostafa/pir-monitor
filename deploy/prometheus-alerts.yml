@@ -1,0 +1,20 @@
+groups:
+  - name: pir-device
+    rules:
+      - alert: PirDeviceOffline
+        expr: pir_device_online == 0
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "PIR device {{ $labels.device }} is offline"
+          description: "The device has reported an offline status."
+
+      - alert: PirDeviceSilent
+        expr: time() - pir_last_seen_timestamp_seconds > 120
+        for: 15s
+        labels:
+          severity: warning
+        annotations:
+          summary: "PIR device {{ $labels.device }} is silent"
+          description: "No motion or status message has been received for over two minutes."

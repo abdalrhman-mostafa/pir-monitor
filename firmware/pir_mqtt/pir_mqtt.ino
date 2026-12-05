@@ -1,13 +1,6 @@
 #include <WiFi.h>
 #include <PubSubClient.h>
-
-const char* WIFI_SSID = "Orange-Ahmed";
-const char* WIFI_PASS = "0243115292";
-const char* MQTT_HOST = "192.168.1.7";
-const int   MQTT_PORT = 1883;
-const char* MQTT_USER = "esp32";
-const char* MQTT_PASS = "CHANGE_ME";
-const char* DEVICE_ID = "esp32-01";
+#include "secrets.h"
 
 const int PIR_PIN = 27;
 WiFiClient wifi;
@@ -17,16 +10,23 @@ unsigned long lastBeat = 0;
 char topicMotion[64], topicStatus[64];
 
 void connectWiFi() {
+  Serial.printf("Connecting to Wi-Fi: %s\n", WIFI_SSID);
   WiFi.begin(WIFI_SSID, WIFI_PASS);
   while (WiFi.status() != WL_CONNECTED) delay(500);
+  Serial.printf("Wi-Fi connected; IP: %s\n", WiFi.localIP().toString().c_str());
 }
 
 void connectMQTT() {
   while (!mqtt.connected()) {
+    Serial.printf("Connecting to MQTT broker %s:%d\n", MQTT_HOST, MQTT_PORT);
     // Last Will: broker publishes "offline" if the device drops
     if (mqtt.connect(DEVICE_ID, MQTT_USER, MQTT_PASS, topicStatus, 1, true, "offline")) {
       mqtt.publish(topicStatus, "online", true);
-    } else delay(2000);
+      Serial.println("MQTT connected");
+    } else {
+      Serial.printf("MQTT connection failed, state=%d; retrying\n", mqtt.state());
+      delay(2000);
+    }
   }
 }
 
@@ -37,6 +37,7 @@ void setup() {
   snprintf(topicStatus, sizeof(topicStatus), "sensors/%s/status", DEVICE_ID);
   connectWiFi();
   mqtt.setServer(MQTT_HOST, MQTT_PORT);
+  Serial.println("Warming up PIR sensor for 30 seconds");
   delay(30000); // PIR warm-up
 }
 
