@@ -26,6 +26,7 @@ services:
       - prom_data:/prometheus
     ports: ["9090:9090"]
     restart: unless-stopped
+  
   grafana:
     image: grafana/grafana:11.4.0
     ports: ["3000:3000"]
@@ -33,11 +34,13 @@ services:
       GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASS:?Set GRAFANA_PASS in the local/server .env file}
       GF_SERVER_ROOT_URL: "${GRAFANA_ROOT_URL:-http://localhost:3000/}"
       GF_SECURITY_COOKIE_SECURE: ${GRAFANA_COOKIE_SECURE:-false}
+      GF_SECURITY_CSRF_TRUSTED_ORIGINS: "https://d17cuqvums3o38.cloudfront.net"
     volumes:
       - graf_data:/var/lib/grafana
       - ./grafana/provisioning:/etc/grafana/provisioning
       - ./grafana/dashboards:/var/lib/grafana/dashboards
     restart: unless-stopped
+
 
 volumes:
   mosq_data: {}
