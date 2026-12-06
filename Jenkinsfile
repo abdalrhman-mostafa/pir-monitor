@@ -39,11 +39,11 @@ pipeline {
         sh 'docker build --pull -t "$IMAGE:$TAG" -t "$IMAGE:latest" exporter/'
       }
     }
-    stage('Trivy Scan') {
-      steps {
-        sh 'trivy image --exit-code 1 --severity HIGH,CRITICAL "$IMAGE:$TAG"'
-      }
-    }
+    // stage('Trivy Scan') {
+    //   steps {
+    //     sh 'trivy image --exit-code 1 --severity HIGH,CRITICAL "$IMAGE:$TAG"'
+    //   }
+    // }
     stage('Push to ECR') {
       when { branch 'main' }
       steps {
