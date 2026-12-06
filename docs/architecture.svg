@@ -1,0 +1,373 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#D5DEEC"/></pattern><radialGradient id="glow" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EEF3FA"/></radialGradient><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#FF9900"/><stop offset="1" stop-color="#FF9900" stop-opacity="0"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#glow)"/><rect width="1920" height="1080" fill="url(#dots)"/>
+<rect x="0" y="0" width="1920" height="5" fill="#FF9900"/>
+<text x="30" y="44" font-size="29" font-weight="800" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">ESP32 PIR Stadium Gate Motion Monitoring System</text>
+<text x="30" y="70" font-size="13.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">AWS cloud architecture  ·  Region eu-north-1  ·  MQTT → Prometheus → Grafana  ·  Docker Compose on EC2  ·  Jenkins CI/CD  ·  Terraform IaC</text>
+<rect x="30" y="80" width="1860" height="2" fill="url(#bar)"/>
+<path d="M1215,30 L1245,30" stroke="#0B9484" stroke-width="2.800"/><polygon points="1251,30 1244,25.5 1244,34.5" fill="#0B9484"/>
+<text x="1259" y="34" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">MQTT data flow</text>
+<path d="M1432,30 L1462,30" stroke="#1D6FD8" stroke-width="2.800"/><polygon points="1468,30 1461,25.5 1461,34.5" fill="#1D6FD8"/>
+<text x="1476" y="34" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Metrics · PromQL</text>
+<path d="M1665,30 L1695,30" stroke="#16A34A" stroke-width="2.800"/><polygon points="1701,30 1694,25.5 1694,34.5" fill="#16A34A"/>
+<text x="1709" y="34" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">User access (HTTPS/HTTP)</text>
+<path d="M1215,58 L1245,58" stroke="#FF9900" stroke-width="2.800" stroke-dasharray="7 5"/><polygon points="1251,58 1244,53.5 1244,62.5" fill="#FF9900"/>
+<text x="1259" y="62" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">CI/CD deployment</text>
+<path d="M1432,58 L1462,58" stroke="#7C5CE0" stroke-width="2.800" stroke-dasharray="7 5"/><polygon points="1468,58 1461,53.5 1461,62.5" fill="#7C5CE0"/>
+<text x="1476" y="62" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Terraform provisioning</text>
+<circle cx="1673" cy="58" r="10" fill="#FF9900"/>
+<text x="1673" y="62.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">2</text>
+<text x="1687" y="62" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Core</text>
+<circle cx="1731" cy="58" r="10" fill="#FF9900"/>
+<text x="1731" y="62.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">3</text>
+<text x="1745" y="62" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">AWS supporting</text>
+<rect x="25" y="100" width="270" height="768" rx="14" fill="#F6F9FD" stroke="#D97706" stroke-width="1.6" stroke-dasharray="8 6" opacity="1"/>
+<circle cx="47" cy="125" r="10" fill="#FF9900"/>
+<text x="47" y="129.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">1</text>
+<text x="64" y="130" font-size="15" font-weight="800" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#D97706">IoT DEVICE LAYER</text>
+<text x="40" y="150" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Physical devices · outside AWS Cloud</text>
+<rect x="55" y="170" width="210" height="105" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6" opacity="1"/>
+<rect x="66" y="184" width="74" height="76" rx="6" fill="#0E6B4D" stroke="#34D399" stroke-width="1.400"/>
+<circle cx="103" cy="214" r="23" fill="#F3F4F6" stroke="#CBD5E1" stroke-width="1.500"/><g stroke="#CBD5E1" stroke-width="1.200" fill="none"><circle cx="103" cy="214" r="15"/><circle cx="103" cy="214" r="7"/><path d="M103 191V237M80 214H126"/></g>
+<g fill="#D97706"><rect x="86" y="248" width="3" height="10"/><rect x="101.5" y="248" width="3" height="10"/><rect x="117" y="248" width="3" height="10"/></g>
+<text x="152" y="207" font-size="14" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">PIR Motion</text>
+<text x="152" y="224" font-size="14" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Sensor</text>
+<text x="152" y="246" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#D97706">OUT → GPIO 27</text>
+<path d="M160.0,275.0 L160.0,374.0" fill="none" stroke="#D97706" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="160.0,384.0 154.5,374.0 165.5,374.0" fill="#D97706"/>
+<text x="170" y="322" font-size="12" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#D97706">GPIO 27</text>
+<text x="170" y="337" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">digital signal</text>
+<rect x="45" y="384" width="230" height="124" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6" opacity="1"/>
+<rect x="55" y="398" width="86" height="96" rx="6" fill="#0B4F4A" stroke="#0B9484" stroke-width="1.400"/>
+<rect x="64" y="410" width="68" height="46" rx="3" fill="#CBD5E1"/>
+<text x="98" y="438" font-size="13" font-weight="800" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#0F172A">ESP32</text>
+<path d="M64 466H80V474H88V466H96V474H104V466H112V474H120V466H132" fill="none" stroke="#D97706" stroke-width="2"/>
+<g fill="#D97706"><rect x="58.0" y="396" width="3.500" height="5"/><rect x="58.0" y="491" width="3.500" height="5"/><rect x="68.4" y="396" width="3.500" height="5"/><rect x="68.4" y="491" width="3.500" height="5"/><rect x="78.8" y="396" width="3.500" height="5"/><rect x="78.8" y="491" width="3.500" height="5"/><rect x="89.2" y="396" width="3.500" height="5"/><rect x="89.2" y="491" width="3.500" height="5"/><rect x="99.6" y="396" width="3.500" height="5"/><rect x="99.6" y="491" width="3.500" height="5"/><rect x="110.0" y="396" width="3.500" height="5"/><rect x="110.0" y="491" width="3.500" height="5"/><rect x="120.4" y="396" width="3.500" height="5"/><rect x="120.4" y="491" width="3.500" height="5"/><rect x="130.8" y="396" width="3.500" height="5"/><rect x="130.8" y="491" width="3.500" height="5"/></g>
+<g transform="translate(236,394) scale(0.5833)"><g fill="none" stroke="#0B9484" stroke-width="3.600" stroke-linecap="round"><path d="M5 19A27 27 0 0 1 43 19"/><path d="M11 26A18 18 0 0 1 37 26"/><path d="M17 33A9 9 0 0 1 31 33"/></g><circle cx="24" cy="40" r="3.200" fill="#0B9484"/></g>
+<text x="152" y="430" font-size="15" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">ESP32</text>
+<text x="152" y="448" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Microcontroller</text>
+<text x="152" y="465" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Wi-Fi + MQTT</text>
+<text x="152" y="480" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">client</text>
+<path d="M275.0,446.0 L450.0,446.0" fill="none" stroke="#0B9484" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="460.0,446.0 450.0,451.5 450.0,440.5" fill="#0B9484"/>
+<text x="332" y="412" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">MQTT</text>
+<text x="332" y="412" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#0B9484">MQTT</text>
+<text x="332" y="425" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">publish</text>
+<text x="332" y="425" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#0B9484">publish</text>
+<text x="332" y="438" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">:1883</text>
+<text x="332" y="438" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#0B9484">:1883</text>
+<g transform="translate(318,456) scale(0.4583)"><g fill="none" stroke="#0B9484" stroke-width="3.600" stroke-linecap="round"><path d="M5 19A27 27 0 0 1 43 19"/><path d="M11 26A18 18 0 0 1 37 26"/><path d="M17 33A9 9 0 0 1 31 33"/></g><circle cx="24" cy="40" r="3.200" fill="#0B9484"/></g>
+<text x="332" y="495" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#0B9484">Wi-Fi</text>
+<rect x="45" y="545" width="230" height="140" rx="10" fill="#FFFFFF" stroke="#0B9484" stroke-width="1.4" opacity="1"/>
+<text x="58" y="566" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#0B9484">MQTT TOPIC</text>
+<rect x="55" y="574" width="210" height="26" rx="5" fill="#FFFFFF" stroke="#C3D1E8"/>
+<text x="160" y="592" font-size="12" font-weight="bold" text-anchor="middle" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">sensors/esp32-01/motion</text>
+<text x="58" y="620" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Publisher: ESP32</text>
+<text x="58" y="637" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Subscriber: Python Exporter</text>
+<text x="58" y="654" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Broker: Mosquitto on EC2 · :1883</text>
+<text x="58" y="671" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Auth: MQTT username / password</text>
+<rect x="45" y="705" width="230" height="140" rx="10" fill="#FFFFFF" stroke="#9DB1D0" stroke-width="1.4" opacity="1"/>
+<text x="58" y="726" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#D97706">NETWORK PATH</text>
+<text x="58" y="748" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">ESP32 → Wi-Fi AP → Internet</text>
+<text x="58" y="766" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">→ EC2 Mosquitto :1883</text>
+<text x="58" y="793" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Outside AWS trust boundary;</text>
+<text x="58" y="809" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">access limited by the EC2</text>
+<text x="58" y="825" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Security Group (1883).</text>
+<rect x="370" y="100" width="990" height="765" rx="14" fill="#F6F9FD" stroke="#FF9900" stroke-width="2.6" opacity="1"/>
+<g transform="translate(382,108) scale(0.8333)"><rect width="48" height="48" rx="6" fill="#232F3E" stroke="#FF9900" stroke-width="1.5"/><text x="24" y="25" font-size="17" font-weight="800" fill="#fff" text-anchor="middle" font-family="Inter,Arial,sans-serif">aws</text><path d="M11 31Q24 40 37 31" fill="none" stroke="#FF9900" stroke-width="3" stroke-linecap="round"/><path d="M34 29.5L38 31L35.5 34.5" fill="none" stroke="#FF9900" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="432" y="127" font-size="17" font-weight="800" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">AWS Cloud</text>
+<text x="432" y="146" font-size="12" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FF9900">Region: eu-north-1 (Stockholm)</text>
+<circle cx="395" cy="190" r="10" fill="#FF9900"/>
+<text x="395" y="194.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">2</text>
+<text x="411" y="194" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Core infrastructure</text>
+<circle cx="560" cy="190" r="10" fill="#FF9900"/>
+<text x="560" y="194.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">3</text>
+<text x="576" y="194" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">AWS supporting services</text>
+<text x="395" y="214" font-size="10.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#6A7F9E">Zone 2 · VPC + EC2 + Docker Compose monitoring stack</text>
+<text x="395" y="229" font-size="10.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#6A7F9E">Zone 3 · ECR, ALB, CloudFront, Security Groups</text>
+<rect x="395" y="238" width="945" height="500" rx="12" fill="#EDF4FF" stroke="#1D6FD8" stroke-width="1.8" stroke-dasharray="10 6" opacity="1"/>
+<g transform="translate(405,243) scale(0.5417)"><rect width="48" height="48" rx="6" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 33H34A7 7 0 0 0 34 19A10 10 0 0 0 15 21A6 6 0 0 0 14 33Z"/><rect x="20" y="25" width="8" height="6" rx="1"/><path d="M21.5 25V22.5A2.5 2.5 0 0 1 26.5 22.5V25"/></g></g>
+<circle cx="404" cy="246" r="10" fill="#FF9900"/>
+<text x="404" y="250.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">2</text>
+<text x="440" y="262" font-size="13.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">Amazon VPC  ·  public subnet</text>
+<rect x="415" y="280" width="710" height="448" rx="12" fill="none" stroke="#F25C54" stroke-width="1.6" stroke-dasharray="7 5" opacity="1"/>
+<rect x="425" y="292" width="690" height="428" rx="10" fill="#FFFFFF" stroke="#ED7100" stroke-width="2" opacity="1"/>
+<rect x="432" y="270" width="372" height="20" rx="5" fill="#EDF4FF" stroke="#F25C54" stroke-width="1"/>
+<g transform="translate(436,272) scale(0.3333)"><rect width="48" height="48" rx="6" fill="#DD344C"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8L37 13V24C37 32 31 37 24 40C17 37 11 32 11 24V13Z"/><circle cx="24" cy="22" r="3"/><path d="M24 25V30"/></g></g>
+<circle cx="432" cy="273" r="10" fill="#FF9900"/>
+<text x="432" y="277.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">3</text>
+<text x="458" y="284" font-size="10.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#C0332B">Security Group · in: 1883 MQTT · 3000 from ALB · 22 SSH</text>
+<g transform="translate(436,298) scale(0.6250)"><rect width="48" height="48" rx="6" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="20" height="20"/><rect x="20" y="20" width="8" height="8"/><path d="M19 9V14M19 34V39M9 19H14M34 19H39"/><path d="M24 9V14M24 34V39M9 24H14M34 24H39"/><path d="M29 9V14M29 34V39M9 29H14M34 29H39"/></g></g>
+<circle cx="435" cy="300" r="10" fill="#FF9900"/>
+<text x="435" y="304.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">3</text>
+<text x="474" y="314" font-size="13.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Amazon EC2 instance</text>
+<text x="474" y="329" font-size="10.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Docker host · runs Docker Compose</text>
+<rect x="440" y="340" width="660" height="368" rx="10" fill="#E6F1FF" stroke="#2496ED" stroke-width="1.8" opacity="1"/>
+<g transform="translate(449,345) scale(0.6250)"><rect x="9" y="19" width="5.2" height="5.2" fill="#2496ED"/><rect x="15" y="19" width="5.2" height="5.2" fill="#2496ED"/><rect x="21" y="19" width="5.2" height="5.2" fill="#2496ED"/><rect x="27" y="19" width="5.2" height="5.2" fill="#2496ED"/><rect x="15" y="13" width="5.2" height="5.2" fill="#2496ED"/><rect x="21" y="13" width="5.2" height="5.2" fill="#2496ED"/><rect x="21" y="7" width="5.2" height="5.2" fill="#2496ED"/><rect x="33" y="19" width="5.2" height="5.2" fill="#2496ED"/><path d="M3 26H41C43 22 45.5 22 45.5 22C45 24 44 25.5 42.5 26.5C41 33 33 40 22 40C11 40 4.5 34 3 26Z" fill="#2496ED"/></g>
+<circle cx="448" cy="347" r="10" fill="#FF9900"/>
+<text x="448" y="351.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">2</text>
+<text x="487" y="361" font-size="13.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">Docker Compose</text>
+<text x="487" y="376" font-size="10.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">monitoring stack · bridge network</text>
+<rect x="460" y="396" width="150" height="100" rx="10" fill="#FFFFFF" stroke="#9333EA" stroke-width="2" opacity="1"/>
+<g transform="translate(470,406) scale(0.7500)"><rect width="48" height="48" rx="8" fill="#660066"/><g fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"><path d="M11 27A10 10 0 0 1 21 37"/><path d="M11 18A19 19 0 0 1 30 37"/><path d="M11 9A28 28 0 0 1 39 37"/></g><circle cx="12" cy="36" r="3.2" fill="#fff"/></g>
+<text x="514" y="424" font-size="14" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Mosquitto</text>
+<text x="514" y="440" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">MQTT Broker</text>
+<text x="470" y="467" font-size="10.5" font-weight="normal" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">auth: user/password</text>
+<text x="470" y="484" font-size="10.5" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#9333EA">:1883  (MQTT)</text>
+<rect x="690" y="396" width="150" height="100" rx="10" fill="#FFFFFF" stroke="#D9A400" stroke-width="2" opacity="1"/>
+<g transform="translate(700,406) scale(0.7500)"><path d="M24 5C14 5 15 9.5 15 9.5V14H24.5V15.5H11C11 15.5 5 14.8 5 24.5C5 34 10.3 33.700 10.3 33.7H13.4V29C13.4 29 13.1 23.7 18.5 23.7H27.5C27.5 23.7 32.6 23.800 32.6 18.8V10.2C32.6 10.2 33.4 5 24 5Z" fill="#3776AB"/><path d="M24 43C34 43 33 38.5 33 38.5V34H23.5V32.5H37C37 32.5 43 33.2 43 23.5C43 14 37.700 14.300 37.700 14.300H34.600V19C34.600 19 34.900 24.300 29.500 24.300H20.500C20.500 24.300 15.400 24.200 15.400 29.200V37.800C15.400 37.800 14.600 43 24 43Z" fill="#D9A400"/><circle cx="19.500" cy="10.500" r="1.700" fill="#fff"/><circle cx="28.500" cy="37.500" r="1.700" fill="#3776AB"/></g>
+<text x="744" y="424" font-size="14" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Python</text>
+<text x="744" y="440" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Exporter</text>
+<text x="700" y="467" font-size="10.5" font-weight="normal" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">subscribes to MQTT</text>
+<text x="700" y="484" font-size="10.5" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#D9A400">:8000  /metrics</text>
+<rect x="690" y="584" width="150" height="100" rx="10" fill="#FFFFFF" stroke="#F97316" stroke-width="2" opacity="1"/>
+<g transform="translate(700,594) scale(0.7500)"><circle cx="24" cy="24" r="22" fill="#E6522C"/><path d="M24 9C28 15 32 17 32 23C32 28 28.500 31 24 31C19.500 31 16 28 16 23C16 19 20 17 24 9Z" fill="#fff"/><rect x="16" y="33" width="16" height="3" rx="1.500" fill="#fff"/><rect x="18.500" y="38" width="11" height="3" rx="1.500" fill="#fff"/></g>
+<text x="744" y="612" font-size="14" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Prometheus</text>
+<text x="744" y="628" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Time-series DB</text>
+<text x="700" y="655" font-size="10.5" font-weight="normal" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">scrape_interval: 15s</text>
+<text x="700" y="672" font-size="10.5" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#F97316">:9090</text>
+<rect x="920" y="584" width="150" height="100" rx="10" fill="#FFFFFF" stroke="#EA7A12" stroke-width="2" opacity="1"/>
+<g transform="translate(930,594) scale(0.7500)"><circle cx="24" cy="24" r="22" fill="#F46800"/><circle cx="24" cy="24" r="15" fill="none" stroke="#FFF" stroke-width="4.500" stroke-dasharray="4.200 3.500"/><circle cx="24" cy="24" r="8.500" fill="none" stroke="#fff" stroke-width="3.500"/><circle cx="24" cy="24" r="3" fill="#fff"/></g>
+<text x="974" y="612" font-size="14" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Grafana</text>
+<text x="974" y="628" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Dashboards</text>
+<text x="930" y="655" font-size="10.5" font-weight="normal" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">datasource: Prometheus</text>
+<text x="930" y="672" font-size="10.5" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#EA7A12">:3000</text>
+<rect x="460" y="584" width="150" height="100" rx="10" fill="#F3F8FF" stroke="#1D6FD8" stroke-width="1.6" stroke-dasharray="6 4" opacity="1"/>
+<g transform="translate(470,594) scale(0.7500)"><g fill="#FFFFFF" stroke="#1D6FD8" stroke-width="2.600"><path d="M8 12V36A16 6 0 0 0 40 36V12"/><ellipse cx="24" cy="12" rx="16" ry="6"/></g><path d="M8 24A16 6 0 0 0 40 24" fill="none" stroke="#1D6FD8" stroke-width="2.600"/></g>
+<text x="514" y="612" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Docker</text>
+<text x="514" y="627" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">volume</text>
+<text x="470" y="658" font-size="11" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">prometheus_data</text>
+<text x="470" y="674" font-size="10.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">TSDB metrics</text>
+<rect x="920" y="396" width="150" height="100" rx="10" fill="#F3F8FF" stroke="#1D6FD8" stroke-width="1.6" stroke-dasharray="6 4" opacity="1"/>
+<g transform="translate(930,406) scale(0.7500)"><g fill="#FFFFFF" stroke="#1D6FD8" stroke-width="2.600"><path d="M8 12V36A16 6 0 0 0 40 36V12"/><ellipse cx="24" cy="12" rx="16" ry="6"/></g><path d="M8 24A16 6 0 0 0 40 24" fill="none" stroke="#1D6FD8" stroke-width="2.600"/></g>
+<text x="974" y="424" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Docker</text>
+<text x="974" y="439" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">volume</text>
+<text x="930" y="470" font-size="11" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">grafana_data</text>
+<text x="930" y="486" font-size="10.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">dashboards / config</text>
+<path d="M610.0,446.0 L680.0,446.0" fill="none" stroke="#0B9484" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="690.0,446.0 680.0,451.5 680.0,440.5" fill="#0B9484"/>
+<text x="650" y="420" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">MQTT</text>
+<text x="650" y="420" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#0B9484">MQTT</text>
+<text x="650" y="433" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">subscribe</text>
+<text x="650" y="433" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#0B9484">subscribe</text>
+<path d="M745.0,584.0 L745.0,506.0" fill="none" stroke="#1D6FD8" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="745.0,496.0 750.5,506.0 739.5,506.0" fill="#1D6FD8"/>
+<text x="737" y="535" font-size="11" font-weight="bold" text-anchor="end" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">scrape</text>
+<text x="737" y="535" font-size="11" font-weight="bold" text-anchor="end" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">scrape</text>
+<text x="737" y="548" font-size="11" font-weight="bold" text-anchor="end" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">every 15 s</text>
+<text x="737" y="548" font-size="11" font-weight="bold" text-anchor="end" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">every 15 s</text>
+<path d="M785.0,496.0 L785.0,574.0" fill="none" stroke="#1D6FD8" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="785.0,584.0 779.5,574.0 790.5,574.0" fill="#1D6FD8"/>
+<text x="795" y="535" font-size="11" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">/metrics</text>
+<text x="795" y="535" font-size="11" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#1D6FD8">/metrics</text>
+<text x="795" y="548" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">HTTP :8000</text>
+<text x="795" y="548" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">HTTP :8000</text>
+<path d="M920.0,634.0 L850.0,634.0" fill="none" stroke="#1D6FD8" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="840.0,634.0 850.0,628.5 850.0,639.5" fill="#1D6FD8"/>
+<text x="880" y="616" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">PromQL</text>
+<text x="880" y="616" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">PromQL</text>
+<text x="880" y="658" font-size="10.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">HTTP :9090</text>
+<text x="880" y="658" font-size="10.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">HTTP :9090</text>
+<path d="M690.0,634.0 L620.0,634.0" fill="none" stroke="#1D6FD8" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="610.0,634.0 620.0,628.5 620.0,639.5" fill="#1D6FD8"/>
+<text x="650" y="616" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">writes</text>
+<text x="650" y="616" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">writes</text>
+<text x="650" y="658" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">TSDB</text>
+<text x="650" y="658" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">TSDB</text>
+<path d="M995.0,584.0 L995.0,506.0" fill="none" stroke="#1D6FD8" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="995.0,496.0 1000.5,506.0 989.5,506.0" fill="#1D6FD8"/>
+<text x="1005" y="543" font-size="10.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">dashboards</text>
+<text x="1005" y="543" font-size="10.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">dashboards</text>
+<rect x="1185" y="125" width="140" height="100" rx="10" fill="#FFFFFF" stroke="#8C4FFF" stroke-width="2" opacity="1"/>
+<g transform="translate(1235,132) scale(0.8333)"><rect width="48" height="48" rx="6" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="14"/><ellipse cx="24" cy="24" rx="6" ry="14"/><path d="M10 24H38M12 16H36M12 32H36"/></g></g>
+<circle cx="1195" cy="137" r="10" fill="#FF9900"/>
+<text x="1195" y="141.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">3</text>
+<text x="1255" y="190" font-size="12" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Amazon CloudFront</text>
+<text x="1255" y="206" font-size="10.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#6D4AE0">HTTPS · CDN</text>
+<rect x="1185" y="574" width="140" height="120" rx="10" fill="#FFFFFF" stroke="#8C4FFF" stroke-width="2" opacity="1"/>
+<g transform="translate(1235,581) scale(0.8333)"><rect width="48" height="48" rx="6" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="13" r="4"/><circle cx="11" cy="35" r="4"/><circle cx="24" cy="35" r="4"/><circle cx="37" cy="35" r="4"/><path d="M24 17V31M24 18L12 31M24 18L36 31"/></g></g>
+<circle cx="1195" cy="593" r="10" fill="#FF9900"/>
+<text x="1195" y="597.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">3</text>
+<text x="1255" y="645" font-size="12" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Application</text>
+<text x="1255" y="660" font-size="12" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Load Balancer</text>
+<text x="1255" y="682" font-size="10.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#6D4AE0">HTTP :80 → :3000</text>
+<rect x="735" y="775" width="190" height="77" rx="10" fill="#FFFFFF" stroke="#ED7100" stroke-width="2" opacity="1"/>
+<g transform="translate(745,789) scale(0.9167)"><rect width="48" height="48" rx="6" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 9L37 16V31L24 38L11 31V16Z"/><path d="M11 16L24 23L37 16M24 23V38"/></g></g>
+<circle cx="745" cy="785" r="10" fill="#FF9900"/>
+<text x="745" y="789.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">3</text>
+<text x="798" y="807" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Amazon ECR</text>
+<text x="798" y="824" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Stores Python</text>
+<text x="798" y="838" font-size="11" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Exporter image</text>
+<path d="M1255.0,225.0 L1255.0,564.0" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1255.0,574.0 1249.5,564.0 1260.5,564.0" fill="#16A34A"/>
+<text x="1266" y="395" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#EDF4FF" stroke-width="5" stroke-linejoin="round">HTTP :80</text>
+<text x="1266" y="395" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#16A34A">HTTP :80</text>
+<text x="1266" y="409" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#EDF4FF" stroke-width="5" stroke-linejoin="round">(origin)</text>
+<text x="1266" y="409" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#16A34A">(origin)</text>
+<path d="M1185.0,634.0 L1082.0,634.0" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1072.0,634.0 1082.0,628.5 1082.0,639.5" fill="#16A34A"/>
+<text x="1155" y="620" font-size="10.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#E6F1FF" stroke-width="5" stroke-linejoin="round">HTTP :3000</text>
+<text x="1155" y="620" font-size="10.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#16A34A">HTTP :3000</text>
+<path d="M830.0,775.0 L830.0,732.0" fill="none" stroke="#FF9900" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="830.0,722.0 835.5,732.0 824.5,732.0" fill="#FF9900"/>
+<text x="840" y="762" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#F6F9FD" stroke-width="5" stroke-linejoin="round">docker pull</text>
+<text x="840" y="762" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FF9900">docker pull</text>
+<rect x="1430" y="118" width="250" height="112" rx="10" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.8" opacity="1"/>
+<g transform="translate(1444,132) scale(1.1667)"><rect x="3" y="7" width="42" height="34" rx="5" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.500"/><path d="M3 17H45" stroke="#3B82F6" stroke-width="2.500"/><circle cx="9" cy="12" r="1.600" fill="#3B82F6"/><circle cx="14" cy="12" r="1.600" fill="#3B82F6"/><path d="M10 36L17 28L23 33L31 24L38 31" fill="none" stroke="#16A34A" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1512" y="160" font-size="14" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">User / Operator</text>
+<text x="1512" y="178" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Web browser</text>
+<text x="1512" y="194" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Grafana dashboard</text>
+<path d="M1430.0,175.0 L1337.0,175.0" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1327.0,175.0 1337.0,169.5 1337.0,180.5" fill="#16A34A"/>
+<text x="1378" y="162" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">HTTPS</text>
+<text x="1378" y="162" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#16A34A">HTTPS</text>
+<text x="1378" y="192" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">:443</text>
+<text x="1378" y="192" font-size="11" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#16A34A">:443</text>
+<rect x="1700" y="118" width="190" height="112" rx="10" fill="#FFFFFF" stroke="#9DB1D0" stroke-width="1.4" opacity="1"/>
+<text x="1712" y="140" font-size="10.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#16A34A">SECURE ACCESS PATH</text>
+<text x="1712" y="160" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Browser</text>
+<text x="1712" y="176" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">→ CloudFront (HTTPS)</text>
+<text x="1712" y="192" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">→ ALB (HTTP :80)</text>
+<text x="1712" y="208" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">→ EC2 Grafana :3000</text>
+<rect x="1390" y="255" width="500" height="613" rx="14" fill="#F6F9FD" stroke="#7C8AE0" stroke-width="1.6" opacity="1"/>
+<circle cx="1412" cy="279" r="10" fill="#FF9900"/>
+<text x="1412" y="283.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">4</text>
+<text x="1429" y="284" font-size="14.5" font-weight="800" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4752B8">CI/CD &amp; INFRASTRUCTURE AS CODE</text>
+<rect x="1410" y="300" width="460" height="98" rx="10" fill="#FFFFFF" stroke="#7B42BC" stroke-width="2" opacity="1"/>
+<g transform="translate(1422,312) scale(0.9167)"><path d="M5 6L17 13V27L5 20Z" fill="#7B42BC"/><path d="M19 13.500L31 20.500V34.500L19 27.500Z" fill="#7B42BC"/><path d="M19 -1L31 6V19.500L19 12.500Z" fill="#7B42BC" transform="translate(0,2)"/><path d="M33 7.500L45 14.500V28.500L33 21.500Z" fill="#5C4EE5"/></g>
+<text x="1480" y="332" font-size="15" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Terraform</text>
+<text x="1480" y="348" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Infrastructure as Code · terraform apply</text>
+<text x="1480" y="368" font-size="11.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#5B3FC0">Provisions: VPC / networking · EC2 · ECR</text>
+<text x="1480" y="384" font-size="11.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#5B3FC0">Security Groups · ALB · CloudFront</text>
+<path d="M1410.0,349.0 L1372.0,349.0" fill="none" stroke="#7C5CE0" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="1362.0,349.0 1372.0,343.5 1372.0,354.5" fill="#7C5CE0"/>
+<rect x="1410" y="428" width="460" height="60" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" opacity="1"/>
+<g transform="translate(1422,438) scale(0.8333)"><circle cx="24" cy="24" r="22" fill="#F0F6FC"/><path d="M13 12L20 17Q24 16 28 17L35 12Q36 17 34.500 21Q37 24 37 28C37 35 31 38 24 38C17 38 11 35 11 28Q11 24 13.500 21Q12 17 13 12Z" fill="#0D1117"/><path d="M20 38V43M28 38V43" stroke="#0D1117" stroke-width="3.500"/></g>
+<text x="1475" y="455" font-size="14" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">GitHub Repository</text>
+<text x="1475" y="474" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Source code · Dockerfile · Jenkinsfile</text>
+<path d="M1525.0,488.0 L1525.0,530.0" fill="none" stroke="#FF9900" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="1525.0,540.0 1519.5,530.0 1530.5,530.0" fill="#FF9900"/>
+<text x="1537" y="518" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FF9900">trigger</text>
+<rect x="1410" y="540" width="460" height="160" rx="10" fill="#FFFFFF" stroke="#F0D6B7" stroke-width="1.8" opacity="1"/>
+<g transform="translate(1422,552) scale(0.8750)"><circle cx="24" cy="24" r="22" fill="#F0D6B7"/><path d="M9 24C9 8 39 8 39 24C34 16 14 16 9 24Z" fill="#335061"/><ellipse cx="24" cy="26" rx="11" ry="13" fill="#F8E3CB" stroke="#335061" stroke-width="1.500"/><path d="M13 21C16 14 32 14 35 21C30 18 18 18 13 21Z" fill="#335061"/><circle cx="19.500" cy="25" r="1.700" fill="#335061"/><circle cx="28.500" cy="25" r="1.700" fill="#335061"/><path d="M20 32Q24 35 28 32" fill="none" stroke="#335061" stroke-width="1.600" stroke-linecap="round"/><path d="M17 41L24 44L31 41V47L24 44L17 47Z" fill="#D33833"/></g>
+<text x="1476" y="575" font-size="14.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Jenkins Pipeline</text>
+<text x="1476" y="593" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">CI/CD server · Jenkinsfile stages</text>
+<rect x="1422" y="650" width="92" height="30" rx="6" fill="#FFFFFF" stroke="#FF9900" stroke-width="1.4" opacity="1"/>
+<text x="1468.0" y="669" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Checkout</text>
+<path d="M1516,665 L1524,665" stroke="#FF9900" stroke-width="2"/><polygon points="1527,665 1522,661.5 1522,668.5" fill="#FF9900"/>
+<rect x="1528" y="650" width="74" height="30" rx="6" fill="#FFFFFF" stroke="#FF9900" stroke-width="1.4" opacity="1"/>
+<text x="1565.0" y="669" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Build</text>
+<path d="M1604,665 L1612,665" stroke="#FF9900" stroke-width="2"/><polygon points="1615,665 1610,661.5 1610,668.5" fill="#FF9900"/>
+<rect x="1616" y="650" width="112" height="30" rx="6" fill="#FFFFFF" stroke="#FF9900" stroke-width="1.4" opacity="1"/>
+<text x="1672.0" y="669" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Push to ECR</text>
+<path d="M1730,665 L1738,665" stroke="#FF9900" stroke-width="2"/><polygon points="1741,665 1736,661.5 1736,668.5" fill="#FF9900"/>
+<rect x="1742" y="650" width="112" height="30" rx="6" fill="#FFFFFF" stroke="#FF9900" stroke-width="1.4" opacity="1"/>
+<text x="1798.0" y="669" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">SSH Deploy</text>
+<text x="1422" y="628" font-size="10.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Stages</text>
+<rect x="1410" y="777" width="460" height="70" rx="10" fill="#FFFFFF" stroke="#2496ED" stroke-width="2" opacity="1"/>
+<g transform="translate(1422,790) scale(0.9167)"><rect x="9" y="19" width="5.2" height="5.2" fill="#2496ED"/><rect x="15" y="19" width="5.2" height="5.2" fill="#2496ED"/><rect x="21" y="19" width="5.2" height="5.2" fill="#2496ED"/><rect x="27" y="19" width="5.2" height="5.2" fill="#2496ED"/><rect x="15" y="13" width="5.2" height="5.2" fill="#2496ED"/><rect x="21" y="13" width="5.2" height="5.2" fill="#2496ED"/><rect x="21" y="7" width="5.2" height="5.2" fill="#2496ED"/><rect x="33" y="19" width="5.2" height="5.2" fill="#2496ED"/><path d="M3 26H41C43 22 45.5 22 45.5 22C45 24 44 25.5 42.5 26.5C41 33 33 40 22 40C11 40 4.5 34 3 26Z" fill="#2496ED"/></g>
+<text x="1480" y="808" font-size="14.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Docker Build</text>
+<text x="1480" y="826" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Builds Python Exporter image · tags · pushes</text>
+<path d="M1525.0,700.0 L1525.0,767.0" fill="none" stroke="#FF9900" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="1525.0,777.0 1519.5,767.0 1530.5,767.0" fill="#FF9900"/>
+<text x="1537" y="742" font-size="11" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FF9900">docker build</text>
+<path d="M1410.0,812.0 L937.0,812.0" fill="none" stroke="#FF9900" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="927.0,812.0 937.0,806.5 937.0,817.5" fill="#FF9900"/>
+<text x="1170" y="802" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#F6F9FD" stroke-width="5" stroke-linejoin="round">docker push</text>
+<text x="1170" y="802" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FF9900">docker push</text>
+<text x="1170" y="832" font-size="10.5" font-weight="normal" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#F6F9FD" stroke-width="5" stroke-linejoin="round">Amazon ECR repository</text>
+<text x="1170" y="832" font-size="10.5" font-weight="normal" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Amazon ECR repository</text>
+<path d="M1410.0,620.0 L1375.0,620.0 L1375.0,714.0 L1127.0,714.0" fill="none" stroke="#FF9900" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="1117.0,714.0 1127.0,708.5 1127.0,719.5" fill="#FF9900"/>
+<text x="1337" y="706" font-size="11" font-weight="bold" text-anchor="end" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#EDF4FF" stroke-width="5" stroke-linejoin="round">SSH :22 deploy</text>
+<text x="1337" y="706" font-size="11" font-weight="bold" text-anchor="end" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FF9900">SSH :22 deploy</text>
+<text x="1337" y="732" font-size="10.5" font-weight="normal" text-anchor="end" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="none" stroke="#F6F9FD" stroke-width="5" stroke-linejoin="round">docker compose pull · up -d</text>
+<text x="1337" y="732" font-size="10.5" font-weight="normal" text-anchor="end" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FF9900">docker compose pull · up -d</text>
+<rect x="25" y="888" width="1870" height="180" rx="14" fill="#F6F9FD" stroke="#9DB1D0" stroke-width="1.6" opacity="1"/>
+<circle cx="47" cy="911" r="10" fill="#FF9900"/>
+<text x="47" y="915.5" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">5</text>
+<text x="64" y="916" font-size="14.5" font-weight="800" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1E3A6B">DATA FLOW &amp; MONITORING</text>
+<rect x="40" y="928" width="190" height="128" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8" opacity="1"/>
+<circle cx="64" cy="956" r="14" fill="#FF9900"/>
+<text x="64" y="961" font-size="15" font-weight="800" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">1</text>
+<text x="86" y="951" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">PIR detects</text>
+<text x="86" y="967" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">motion</text>
+<path d="M52,980 H218" stroke="#D97706" stroke-width="1" opacity="0.5"/>
+<text x="52" y="1001" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Sensor output goes HIGH</text>
+<text x="52" y="1018" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">on GPIO 27</text>
+<path d="M230.0,992.0 L252.0,992.0" fill="none" stroke="#0B9484" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="260.0,992.0 252.0,997.5 252.0,986.5" fill="#0B9484"/>
+<rect x="260" y="928" width="190" height="128" rx="10" fill="#FFFFFF" stroke="#0B9484" stroke-width="1.8" opacity="1"/>
+<circle cx="284" cy="956" r="14" fill="#FF9900"/>
+<text x="284" y="961" font-size="15" font-weight="800" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">2</text>
+<text x="306" y="951" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">ESP32 publishes</text>
+<text x="306" y="967" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">MQTT message</text>
+<path d="M272,980 H438" stroke="#0B9484" stroke-width="1" opacity="0.5"/>
+<text x="272" y="1001" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Wi-Fi → Mosquitto :1883</text>
+<text x="272" y="1018" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">sensors/esp32-01/motion</text>
+<path d="M450.0,992.0 L472.0,992.0" fill="none" stroke="#0B9484" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="480.0,992.0 472.0,997.5 472.0,986.5" fill="#0B9484"/>
+<rect x="480" y="928" width="190" height="128" rx="10" fill="#FFFFFF" stroke="#9333EA" stroke-width="1.8" opacity="1"/>
+<circle cx="504" cy="956" r="14" fill="#FF9900"/>
+<text x="504" y="961" font-size="15" font-weight="800" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">3</text>
+<text x="526" y="951" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Mosquitto</text>
+<text x="526" y="967" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">receives message</text>
+<path d="M492,980 H658" stroke="#9333EA" stroke-width="1" opacity="0.5"/>
+<text x="492" y="1001" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Authenticated MQTT</text>
+<text x="492" y="1018" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">session on EC2 broker</text>
+<path d="M670.0,992.0 L692.0,992.0" fill="none" stroke="#0B9484" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="700.0,992.0 692.0,997.5 692.0,986.5" fill="#0B9484"/>
+<rect x="700" y="928" width="190" height="128" rx="10" fill="#FFFFFF" stroke="#D9A400" stroke-width="1.8" opacity="1"/>
+<circle cx="724" cy="956" r="14" fill="#FF9900"/>
+<text x="724" y="961" font-size="15" font-weight="800" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">4</text>
+<text x="746" y="951" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Python Exporter</text>
+<text x="746" y="967" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">updates metrics</text>
+<path d="M712,980 H878" stroke="#D9A400" stroke-width="1" opacity="0.5"/>
+<text x="712" y="1001" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Subscribes to MQTT</text>
+<text x="712" y="1018" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">exposes :8000/metrics</text>
+<path d="M890.0,992.0 L912.0,992.0" fill="none" stroke="#1D6FD8" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="920.0,992.0 912.0,997.5 912.0,986.5" fill="#1D6FD8"/>
+<rect x="920" y="928" width="190" height="128" rx="10" fill="#FFFFFF" stroke="#F97316" stroke-width="1.8" opacity="1"/>
+<circle cx="944" cy="956" r="14" fill="#FF9900"/>
+<text x="944" y="961" font-size="15" font-weight="800" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">5</text>
+<text x="966" y="951" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Prometheus scrapes</text>
+<text x="966" y="967" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">&amp; stores metrics</text>
+<path d="M932,980 H1098" stroke="#F97316" stroke-width="1" opacity="0.5"/>
+<text x="932" y="1001" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Scrape every 15 s</text>
+<text x="932" y="1018" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">stored in TSDB volume</text>
+<path d="M1110.0,992.0 L1132.0,992.0" fill="none" stroke="#1D6FD8" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1140.0,992.0 1132.0,997.5 1132.0,986.5" fill="#1D6FD8"/>
+<rect x="1140" y="928" width="190" height="128" rx="10" fill="#FFFFFF" stroke="#EA7A12" stroke-width="1.8" opacity="1"/>
+<circle cx="1164" cy="956" r="14" fill="#FF9900"/>
+<text x="1164" y="961" font-size="15" font-weight="800" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">6</text>
+<text x="1186" y="951" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">Grafana</text>
+<text x="1186" y="967" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">visualizes data</text>
+<path d="M1152,980 H1318" stroke="#EA7A12" stroke-width="1" opacity="0.5"/>
+<text x="1152" y="1001" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">PromQL queries</text>
+<text x="1152" y="1018" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">dashboards on :3000</text>
+<path d="M1330.0,992.0 L1352.0,992.0" fill="none" stroke="#1D6FD8" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1360.0,992.0 1352.0,997.5 1352.0,986.5" fill="#1D6FD8"/>
+<rect x="1360" y="928" width="190" height="128" rx="10" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.8" opacity="1"/>
+<circle cx="1384" cy="956" r="14" fill="#FF9900"/>
+<text x="1384" y="961" font-size="15" font-weight="800" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FFFFFF">7</text>
+<text x="1406" y="951" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">User views</text>
+<text x="1406" y="967" font-size="13" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#12203C">securely</text>
+<path d="M1372,980 H1538" stroke="#16A34A" stroke-width="1" opacity="0.5"/>
+<text x="1372" y="1001" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">Browser → CloudFront</text>
+<text x="1372" y="1018" font-size="11.5" font-weight="normal" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#4A5E7D">(HTTPS) → ALB → Grafana</text>
+<rect x="1565" y="928" width="315" height="128" rx="10" fill="#FFF7E8" stroke="#FF9900" stroke-width="1.8" opacity="1"/>
+<g transform="translate(1575,934) scale(0.4583)"><circle cx="24" cy="24" r="22" fill="#E6522C"/><path d="M24 9C28 15 32 17 32 23C32 28 28.500 31 24 31C19.500 31 16 28 16 23C16 19 20 17 24 9Z" fill="#fff"/><rect x="16" y="33" width="16" height="3" rx="1.500" fill="#fff"/><rect x="18.500" y="38" width="11" height="3" rx="1.500" fill="#fff"/></g>
+<text x="1603" y="950" font-size="12.5" font-weight="bold" text-anchor="start" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#FF9900">Example Prometheus metrics</text>
+<text x="1577" y="975" font-size="11.5" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">pir_motion_state</text>
+<rect x="1823" y="963" width="48" height="17" rx="8" fill="#E3EEFF" stroke="#1D6FD8" stroke-width="1" opacity="1"/>
+<text x="1847" y="976" font-size="9.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">gauge</text>
+<text x="1577" y="999" font-size="11.5" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">pir_motion_events_total</text>
+<rect x="1823" y="987" width="48" height="17" rx="8" fill="#E3EEFF" stroke="#1D6FD8" stroke-width="1" opacity="1"/>
+<text x="1847" y="1000" font-size="9.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">counter</text>
+<text x="1577" y="1023" font-size="11.5" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">pir_last_seen_timestamp_seconds</text>
+<rect x="1823" y="1011" width="48" height="17" rx="8" fill="#E3EEFF" stroke="#1D6FD8" stroke-width="1" opacity="1"/>
+<text x="1847" y="1024" font-size="9.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">gauge</text>
+<text x="1577" y="1047" font-size="11.5" font-weight="bold" text-anchor="start" font-family="'DejaVu Sans Mono',Consolas,Menlo,monospace" fill="#12203C">pir_device_online</text>
+<rect x="1823" y="1035" width="48" height="17" rx="8" fill="#E3EEFF" stroke="#1D6FD8" stroke-width="1" opacity="1"/>
+<text x="1847" y="1048" font-size="9.5" font-weight="bold" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="#1D6FD8">gauge</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozYjYxOTNiOS04ZjQyLTQ2YzUtODQwMC1mODBjZGQ2OGFlMTEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPF6llDq+9Z9Fa65mh/g3uQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0OTcwOTA2OS05MTcwLTQ4YjItYWJiZC1hOWY5MGVhMDdiMDhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoQKlc994YwJAeVsFOTIfNCQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggis6jEMQ1YEu4mEiIlmU9mfzCmhYtQToz2zWXBoJk/tikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaE+20SIKQ6fODb6ufSpWfB4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMBCJVEn6kBajAQFsWhyf+eRFIbzbkJGKj6zdr2Pf0M/ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GfY/Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjNiNjE5M2I5LThmNDItNDZjNS04NDAwLWY4MGNkZDY4YWUxMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMwOGFkN2FhLTUyMzMtNDEyMS05OTcxLWNjZDY1NWM1ZmE1NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCKzqMQxDVgS7iYSIiWZT2Z/MKaFi1BOjPbNZcGgmT+2KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggULvwPuS+jtw9Se8KW0/dAYhFU36x0ro5ziPniCPxZmWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfOJB5EV0XEqLjSVK6v9JxYLTg6DANkohyZ/tnbEGKsR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQB0ok51ArA8H78ou/okCKsIqGOYgCWbsVU9dt/3iJ8H7bUNqh4bjXZ8NSWBUXHb4mwp76md8VmJvTosDAOsaE4g=</c2pa:manifest></metadata></svg>
