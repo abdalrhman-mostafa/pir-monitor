@@ -3,7 +3,7 @@ pipeline {
   parameters {
     string(name: 'AWS_ACCOUNT_ID', defaultValue: '341147942717',
       description: '12-digit AWS account ID containing the pir-exporter ECR repository')
-    string(name: 'SERVER_IP', defaultValue: '',
+    string(name: 'SERVER_IP', defaultValue: '51.20.113.65',
       description: 'EC2 Elastic IP from terraform output server_ip; required for main deploys')
   }
   environment {
