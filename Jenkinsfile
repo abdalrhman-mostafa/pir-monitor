@@ -48,7 +48,7 @@ pipeline {
       when { branch 'main' }
       steps {
         withCredentials([[$class: 'AmazonWebServicesCredentialsBinding',
-                          credentialsId: 'aws-ecr']]) {
+                          credentialsId: 'aws-cred-eks-id']]) {
           sh '''
             set -eu
             aws ecr get-login-password --region "$AWS_REGION" |

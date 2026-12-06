@@ -16,3 +16,4 @@ terraform/*.tfvars
 !terraform/terraform.tfvars.example
 terraform/*.tfplan
 terraform/crash.log
+terraform/tfplan

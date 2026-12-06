@@ -9,6 +9,7 @@ terraform {
   }
 
   backend "s3" {
+    bucket       = "pir-motion-tfstate-341147942717"
     key          = "pir-motion/terraform.tfstate"
     region       = "eu-north-1"
     encrypt      = true
@@ -60,7 +61,7 @@ resource "aws_ecr_repository" "exporter" {
 
 resource "aws_security_group" "pir" {
   name        = "pir-monitor-sg"
-  description = "SSH from administration, MQTT from the device network, and Grafana from its ALB"
+  description = "PIR monitor"
   vpc_id      = data.aws_vpc.default.id
 
   dynamic "ingress" {
@@ -287,7 +288,11 @@ resource "aws_instance" "pir" {
     /tmp/aws/install
     mkdir -p /opt/pir
     chown ubuntu:ubuntu /opt/pir
-  EOF
+   EOF
+
+  lifecycle {
+    ignore_changes = [user_data]
+  }
 
   tags = { Name = "pir-monitor" }
 }
