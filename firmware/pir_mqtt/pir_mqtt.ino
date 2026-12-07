@@ -6,6 +6,7 @@ const int PIR_PIN = 27;
 WiFiClient wifi;
 PubSubClient mqtt(wifi);
 int lastState = -1;
+unsigned long motionCount = 0;
 unsigned long lastBeat = 0;
 char topicMotion[64], topicStatus[64];
 
@@ -47,11 +48,25 @@ void loop() {
   mqtt.loop();
 
   int state = digitalRead(PIR_PIN);
-  if (state != lastState) {                 // publish on change
-    lastState = state;
-    mqtt.publish(topicMotion, state ? "1" : "0");
-    Serial.println(state ? "Motion" : "Clear");
+  if (state != lastState) {
+  lastState = state;
+
+  if (state == HIGH) {
+    motionCount++;
+
+    Serial.printf(
+      "MOTION DETECTED | Total detections: %lu\n",
+      motionCount
+    );
+  } else {
+    Serial.printf(
+      "CLEAR | Total detections: %lu\n",
+      motionCount
+    );
   }
+
+  mqtt.publish(topicMotion, state ? "1" : "0");
+}
   if (millis() - lastBeat > 30000) {        // heartbeat every 30s
     lastBeat = millis();
     mqtt.publish(topicMotion, state ? "1" : "0");
