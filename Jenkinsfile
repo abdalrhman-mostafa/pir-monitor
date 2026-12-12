@@ -3,7 +3,7 @@ pipeline {
   parameters {
     string(name: 'AWS_ACCOUNT_ID', defaultValue: '341147942717',
       description: '12-digit AWS account ID containing the pir-exporter ECR repository')
-    string(name: 'SERVER_IP', defaultValue: '51.20.113.65',
+    string(name: 'SERVER_IP', defaultValue: '13.62.194.142',
       description: 'EC2 Elastic IP from terraform output server_ip; required for main deploys')
   }
   environment {
@@ -39,11 +39,6 @@ pipeline {
         sh 'docker build --pull -t "$IMAGE:$TAG" -t "$IMAGE:latest" exporter/'
       }
     }
-    // stage('Trivy Scan') {
-    //   steps {
-    //     sh 'trivy image --exit-code 1 --severity HIGH,CRITICAL "$IMAGE:$TAG"'
-    //   }
-    // }
     stage('Push to ECR') {
       when { branch 'main' }
       steps {
